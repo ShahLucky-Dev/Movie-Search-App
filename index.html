@@ -7,20 +7,30 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Puritan:ital,wght@0,400;0,700;1,400;1,700&family=Supermercado+One&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
     <title>Movie Search App</title>
   </head>
   <body>
-    <h1>Movie Search App</h1>
-    <hr />
-    <div class="search">
-      <input type="text" id="inp" />
-      <button id="btn">Search</button>
+    <div class="container">
+      <header>
+        <h1>🎬 Movie Search App</h1>
+        <p class="subtitle">Find details, ratings, and plot of any movie</p>
+      </header>
+
+      <div class="search">
+        <input
+          type="text"
+          id="inp"
+          placeholder="Search movie name (e.g. Inception, Interstellar)..."
+        />
+        <button id="btn">Search</button>
+      </div>
+
+      <div id="result"></div>
     </div>
-    <br />
-    <div id="result"></div>
+
     <script src="script.js"></script>
   </body>
 </html>
